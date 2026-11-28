@@ -26,7 +26,7 @@ class OpenRouterProvider(LLMProvider):
         if not self.model or not str(self.model).strip():
             raise LLMProviderError(
                 "OpenRouter provider requires a model.\n"
-                "Set providers.openrouter.model (e.g. openai/gpt-4o, deepseek/deepseek-chat)."
+                "Set providers.openrouter.model (e.g. openai/gpt-6-luna, deepseek/deepseek-chat)."
             )
 
     def _get_client(self):
