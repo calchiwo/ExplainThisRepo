@@ -178,18 +178,18 @@ def _prompt_provider_config(provider: str) -> Dict[str, str]:
             raise RuntimeError("API key cannot be empty")
 
         err.print("Select OpenRouter model:", style="bold")
-        err.print("  1) openai/gpt-4o (balanced)")
-        err.print("  2) anthropic/claude-3.5-sonnet (reasoning)")
-        err.print("  3) meta-llama/llama-3-70b-instruct (open)")
+        err.print("  1) openai/gpt-6-luna (balanced)")
+        err.print("  2) anthropic/claude-sonnet-5.5 (reasoning)")
+        err.print("  3) meta-llama/llama-3.3-70b-instruct (open)")
         err.print("  4) deepseek/deepseek-chat (cheap/fast)")
         err.print("  5) Enter model manually")
 
         choice = input("> ").strip()
 
         model_map = {
-            "1": "openai/gpt-4o",
-            "2": "anthropic/claude-3.5-sonnet",
-            "3": "meta-llama/llama-3-70b-instruct",
+            "1": "openai/gpt-6-luna",
+            "2": "anthropic/claude-sonnet-5.5",
+            "3": "meta-llama/llama-3.3-70b-instruct",
             "4": "deepseek/deepseek-chat",
         }
 

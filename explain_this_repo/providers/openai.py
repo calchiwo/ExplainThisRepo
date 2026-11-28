@@ -4,7 +4,7 @@ from typing import Any, Dict
 
 from explain_this_repo.providers.base import LLMProvider, LLMProviderError
 
-DEFAULT_MODEL = "gpt-4o-mini"
+DEFAULT_MODEL = "gpt-6-luna"
 
 
 class OpenAIProvider(LLMProvider):
