@@ -4,7 +4,7 @@ from typing import Any, Dict
 
 from explain_this_repo.providers.base import LLMProvider, LLMProviderError
 
-DEFAULT_MODEL = "claude-3-5-sonnet-20241022"
+DEFAULT_MODEL = "claude-sonnet-5-5"
 
 
 class AnthropicProvider(LLMProvider):
